@@ -1,0 +1,43 @@
+.episodes-page {
+  min-height: 100vh;
+  padding: 2.5rem 1.5rem;
+  background: radial-gradient(circle at top, #1b2735, #090a0f);
+}
+
+.episodes-header {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.episodes-header h1 {
+  color: #61dafb;
+  font-size: 2.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.episodes-header p {
+  color: #d1d5db;
+  font-size: 1rem;
+}
+
+/* Grid */
+.episodes-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.6rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .episodes-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .episodes-header h1 {
+    font-size: 1.8rem;
+  }
+}
